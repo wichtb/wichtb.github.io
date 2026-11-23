@@ -127,6 +127,16 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-09-15.html";
+            },},{id: "news-chronique-france-un-état-failli-à-notre-porte",
+          title: 'Chronique : « France : un État failli à notre porte ? »...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-11-22.html";
+            },},{id: "news-gptv-la-matinale-les-3-révélations-sur-la-décomposition-de-l-39-ue-que-personne-n-39-attendait",
+          title: 'GPTV La Matinale : « Les 3 révélations sur la décomposition de l&amp;#39;UE...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-11-23.html";
             },},{
         id: 'social-email',
         title: 'Email',
