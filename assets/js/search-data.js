@@ -137,6 +137,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/2026-11-23.html";
+            },},{id: "news-chronique-ce-que-voient-les-russes-emmanuel-todd-et-la-menace-d-39-une-guerre-en-europe",
+          title: 'Chronique : « Ce que voient les Russes » : Emmanuel Todd et...',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/2026-12-20.html";
             },},{
         id: 'social-email',
         title: 'Email',
